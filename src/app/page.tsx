@@ -7,7 +7,6 @@ import FeatureCardTwentyNine from '@/components/sections/feature/featureCardTwen
 import FooterCard from '@/components/sections/footer/FooterCard';
 import HeroSplitKpi from '@/components/sections/hero/HeroSplitKpi';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
-import { Zap } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -26,25 +25,23 @@ export default function LandingPage() {
       <ReactLenis root>
   <div id="nav" data-section="nav">
       <NavbarStyleApple
-      navItems={[]}
+      navItems={[{ name: "Privacy Policy", id: "privacy" }]}
       brandName="PrimeCall AI"
     />
   </div>
 
   <div id="hero" data-section="hero">
       <HeroSplitKpi
-      background={{
-        variant: "plain"}}
-      title="Scaling Businesses Through AI Integration"
-      description="PrimeCall AI helps businesses streamline operations, automate workflows, and boost customer engagement using cutting-edge AI technology."
+      background={{ variant: "plain" }}
+      title="PrimeCall AI: Smart Business Integration"
+      description="PrimeCall AI specializes in bridging your business operations with advanced AI technology. We help businesses optimize workflows and customer engagement by connecting existing systems with custom automation."
       kpis={[
-        { value: "100%", label: "Integration Ready" },
-        { value: "24/7", label: "System Efficiency" },
-        { value: "Easy", label: "Setup Process" },
+        { value: "Custom", label: "AI Integration" },
+        { value: "Targeted", label: "Business Focus" },
+        { value: "Reliable", label: "Automation" },
       ]}
       enableKpiAnimation={true}
-      buttons={[{ text: "Contact Us", href: "#contact" }]}
-      imageSrc="http://img.b2bpic.net/free-photo/woman-typing-laptop-sitting-home-with-automation-lighting-system_482257-8729.jpg"
+      buttons={[{ text: "Get Started", href: "#contact" }]}
       mediaAnimation="slide-up"
     />
   </div>
@@ -57,23 +54,32 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Customer Automation",          description: "Automated engagement via SMS, triggered only when your customers request services or opt-in.",          imageSrc: "http://img.b2bpic.net/free-photo/worker-providing-live-chat-support-typing-keyboard-using-ai-chatbot_482257-126204.jpg",          titleImageSrc: "http://img.b2bpic.net/free-vector/technology-logo-template_23-2150529436.jpg",          buttonText: "Learn More"},
+          title: "AI Workflow Automation",          description: "Seamlessly bridge your existing tools with intelligent AI models for operational efficiency.",          imageSrc: "http://img.b2bpic.net/free-photo/worker-providing-live-chat-support-typing-keyboard-using-ai-chatbot_482257-126204.jpg",          titleImageSrc: "http://img.b2bpic.net/free-vector/technology-logo-template_23-2150529436.jpg",          buttonText: "Contact Us"
+        },
         {
-          title: "Predictive Analytics",          description: "Transform raw business data into actionable growth strategies using our AI models.",          imageSrc: "http://img.b2bpic.net/free-photo/finger-pressing-digital-graphic_1134-293.jpg",          titleImageSrc: "http://img.b2bpic.net/free-photo/line-graph-data-analysis-icon_53876-20802.jpg",          buttonText: "Learn More"},
+          title: "Smart Engagement",          description: "Streamline customer outreach with automated SMS, triggered ONLY when customers actively request services or opt-in.",          imageSrc: "http://img.b2bpic.net/free-photo/finger-pressing-digital-graphic_1134-293.jpg",          titleImageSrc: "http://img.b2bpic.net/free-photo/line-graph-data-analysis-icon_53876-20802.jpg",          buttonText: "Learn More"
+        },
         {
-          title: "Workflow Connectivity",          description: "Seamlessly bridge your existing tools with advanced AI integrations.",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-working-digital-monitors_23-2148910247.jpg",          titleImageSrc: "http://img.b2bpic.net/free-photo/social-network-text-with-networking-application-icons-painted-wall_23-2147841231.jpg",          buttonText: "Learn More"},
+          title: "Privacy Focused",          description: "Your customers' privacy is our priority. We maintain strict compliance for all automated messaging and data handling.",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-working-digital-monitors_23-2148910247.jpg",          titleImageSrc: "http://img.b2bpic.net/free-photo/social-network-text-with-networking-application-icons-painted-wall_23-2147841231.jpg",          buttonText: "Review Policy"
+        },
       ]}
-      title="AI Integration Services"
-      description="Key capabilities to help your business grow."
+      title="What We Do"
+      description="Tailored AI solutions for modern businesses."
     />
+  </div>
+
+  <div id="privacy" data-section="privacy">
+    <div style={{ padding: "4rem 2rem", maxWidth: "800px", margin: "0 auto" }}>
+      <h2 style={{ fontSize: "2rem", marginBottom: "1.5rem" }}>Privacy Policy</h2>
+      <p>At PrimeCall AI, we value your trust. Our automated SMS services are strictly permission-based. Clients' customers receive SMS notifications ONLY after they have explicitly requested services or opted in through our communication channels. We do not engage in unsolicited messaging.</p>
+    </div>
   </div>
 
   <div id="contact" data-section="contact">
       <ContactText
       useInvertedBackground={false}
-      background={{
-        variant: "plain"}}
-      text="Ready to integrate AI into your business? Contact us at primecallaillc@gmail.com or call 706-510-9446."
+      background={{ variant: "plain" }}
+      text="Ready to transform your operations? Get in touch with us at primecallaillc@gmail.com or call 706-510-9446."
     />
   </div>
 
